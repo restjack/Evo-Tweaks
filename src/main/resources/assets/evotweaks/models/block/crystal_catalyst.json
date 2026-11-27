@@ -1,7 +1,0 @@
-{
-  "parent": "evotweaks:block/field_crystal",
-  "textures": {
-    "side": "evotweaks:block/crystal_catalyst_side",
-    "top": "evotweaks:block/crystal_catalyst_top"
-  }
-}

@@ -23,14 +23,6 @@ versionRange="${minecraft_version_range}"
 ordering="NONE"
 side="BOTH"
 
-# Load before Draconic Evolution so the config patch lands before DE reads its config.
-[[dependencies.${mod_id}]]
-modId="draconicevolution"
-type="optional"
-versionRange="*"
-ordering="BEFORE"
-side="BOTH"
-
 # Client fix for the GuideME "Hold [G]" tooltip line flickering (OpenGuideHotkeyMixin).
 [[mixins]]
 config="evotweaks.mixins.json"
