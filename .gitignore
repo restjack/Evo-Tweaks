@@ -5,3 +5,9 @@ run/
 old-jars/
 libs/
 handoff-to-draconic/
+
+# Never publish jars or builds (ours or other mods'): no release uploads.
+*.jar
+!gradle/wrapper/gradle-wrapper.jar
+*.zip
+out/

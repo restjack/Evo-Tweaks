@@ -1,6 +1,6 @@
 modLoader="javafml"
 loaderVersion="${loader_version_range}"
-license="All Rights Reserved (personal use)"
+license="CoFH Don't Be a Jerk License (see LICENSE.md)"
 
 [[mods]]
 modId="${mod_id}"
