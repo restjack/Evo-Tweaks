@@ -7,7 +7,7 @@
   ],
   "ingredients": [
     { "ingredient": "minecraft:stone", "count": 1 },
-    { "ingredient": "mysticalagriculture:draconium_essence", "count": 8 }
+    { "ingredient": "mysticalagriculture:draconium_essence", "count": 24 }
   ],
   "result": { "id": "draconicevolution:overworld_draconium_ore", "count": 1 }
 }

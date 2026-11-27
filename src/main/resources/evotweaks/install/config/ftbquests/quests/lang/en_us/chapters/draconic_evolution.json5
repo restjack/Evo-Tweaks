@@ -23,7 +23,9 @@
   ],
   "quest.1E3D41CBF9B319C9.title": "&aGrow Your Own Ore",
   "quest.1E3D41CBF9B319C9.quest_desc": [
-    "&eMystical Agriculture&r has &aDraconium Essence&r. Our pack fixes its ore infusion recipe: put &a1 Stone&r and &a8 Draconium Essence&r in the &3Infusion Altar&r and you get &aDraconium Ore&r back.",
+    "&eMystical Agriculture&r has &aDraconium Essence&r. Two ways to use it:",
+    "- &a8 Essence&r in a ring on a crafting table: &a1 Draconium Ingot&r.",
+    "- The &3Ore Infuser&r (a fuel-powered machine): &a1 Stone&r + &a24 Essence&r gives &aDraconium Ore&r. Mine it with Fortune or run it through a crusher for a little more than the ring recipe.",
     "",
     "Slower than an End trip at first, but a farm keeps paying while you sleep."
   ],
@@ -104,6 +106,15 @@
     "Injectors go in line with the core (up, down or any side, up to one block off the line), up to 16 blocks away, facing it, with clear line of sight. Leave at least two empty blocks between an injector and the core.",
     "",
     "Open the core to start. A spare item in any linked injector means no recipe is found."
+  ],
+  "quest.38261BB9EF5FEF2D.title": "&dFusion Conductor",
+  "quest.38261BB9EF5FEF2D.quest_subtitle": "Fusion on autopilot",
+  "quest.38261BB9EF5FEF2D.quest_desc": [
+    "Place the &dFusion Conductor&r directly on top of your &6Fusion Crafting Core&r. Pipes, AE2 or Refined Storage fill its input; it loads the core and the injectors, powers them, and puts the result in its output.",
+    "",
+    "Feed it energy from any side. A &aDraconic capacitor&r in its upgrade slot makes it faster: Wyvern 2x, Draconic 4x, Chaotic 8x, for 4x, 16x and 64x the energy.",
+    "",
+    "Use the &erecipe lock&r and &ebatch&r count to make exactly what you need. Only you, your team and operators can change its settings."
   ],
   "quest.189AB69CA105C29C.title": "&aFusion Injectors",
   "quest.189AB69CA105C29C.quest_desc": [
@@ -279,6 +290,12 @@
     "64M OP buffer and 127 block range. Fusion crafted four at a time from Wyvern relays on Draconic injectors.",
     "",
     "Big enough for reactor wiring."
+  ],
+  "quest.65B5677588ED512D.title": "&4Chaos on the Wire",
+  "quest.65B5677588ED512D.quest_desc": [
+    "Your Draconic network has hit its limits. Fuse four &dDraconic relay crystals&r with chaos shards and a &4Chaotic Core&r on &4Chaotic injectors&r to get four &4Chaotic crystals&r: four times the buffer and wireless power, twice the links and range.",
+    "",
+    "Split a relay to get I/O crystals, or build it into a wireless crystal to power a whole base from one spot. Range is 256 blocks, but both ends must be loaded for energy to flow."
   ],
   "quest.3AF3BCB09941396C.title": "&aFlux Gate",
   "quest.3AF3BCB09941396C.quest_desc": [

@@ -30,3 +30,7 @@ type="optional"
 versionRange="*"
 ordering="BEFORE"
 side="BOTH"
+
+# Client fix for the GuideME "Hold [G]" tooltip line flickering (OpenGuideHotkeyMixin).
+[[mixins]]
+config="evotweaks.mixins.json"

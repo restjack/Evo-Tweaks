@@ -1,0 +1,18 @@
+{
+  "model": {
+    "type": "minecraft:composite",
+    "models": [
+      {
+        "type": "minecraft:model",
+        "model": "evotweaks:block/crystal_catalyst"
+      },
+      {
+        "type": "minecraft:special",
+        "base": "evotweaks:block/crystal_catalyst",
+        "model": {
+          "type": "evotweaks:crystal_catalyst"
+        }
+      }
+    ]
+  }
+}

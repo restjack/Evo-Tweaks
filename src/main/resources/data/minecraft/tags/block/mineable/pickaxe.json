@@ -1,0 +1,24 @@
+{
+  "values": [
+    {
+      "id": "evotweaks:basic_field_crystal",
+      "required": false
+    },
+    {
+      "id": "evotweaks:wyvern_field_crystal",
+      "required": false
+    },
+    {
+      "id": "evotweaks:draconic_field_crystal",
+      "required": false
+    },
+    {
+      "id": "evotweaks:chaotic_field_crystal",
+      "required": false
+    },
+    {
+      "id": "evotweaks:crystal_catalyst",
+      "required": false
+    }
+  ]
+}

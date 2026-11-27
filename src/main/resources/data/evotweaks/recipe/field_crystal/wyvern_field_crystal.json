@@ -1,0 +1,42 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "draconicevolution"
+    }
+  ],
+  "type": "draconicevolution:fusion_crafting",
+  "catalyst": "evotweaks:basic_field_crystal",
+  "ingredients": [
+    {
+      "consume": true,
+      "ingredient": "draconicevolution:wyvern_energy_core"
+    },
+    {
+      "consume": true,
+      "ingredient": "draconicevolution:draconium_core"
+    },
+    {
+      "consume": true,
+      "ingredient": "draconicevolution:wyvern_energy_core"
+    },
+    {
+      "consume": true,
+      "ingredient": "draconicevolution:wyvern_energy_core"
+    },
+    {
+      "consume": true,
+      "ingredient": "draconicevolution:draconium_core"
+    },
+    {
+      "consume": true,
+      "ingredient": "draconicevolution:wyvern_energy_core"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "evotweaks:wyvern_field_crystal"
+  },
+  "techLevel": "wyvern",
+  "totalEnergy": 32000
+}

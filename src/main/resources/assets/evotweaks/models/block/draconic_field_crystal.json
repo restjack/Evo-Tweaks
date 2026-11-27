@@ -1,0 +1,7 @@
+{
+  "parent": "evotweaks:block/field_crystal",
+  "textures": {
+    "side": "evotweaks:block/field_crystal_side_draconic",
+    "top": "evotweaks:block/field_crystal_top_draconic"
+  }
+}

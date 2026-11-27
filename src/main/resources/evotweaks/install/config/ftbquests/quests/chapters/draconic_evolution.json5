@@ -518,6 +518,44 @@
     },
     {
       "icon": {
+        "id": "draconicevolution:fusion_conductor",
+        "count": 1
+      },
+      "x": 5.0,
+      "y": 1.5,
+      "dependencies": [
+        "0268F7572D4C984F",
+        "5F88B5161BE2C7DB"
+      ],
+      "size": 1.0,
+      "id": "38261BB9EF5FEF2D",
+      "tasks": [
+        {
+          "id": "661739E9480671C8",
+          "type": "item",
+          "item": {
+            "id": "draconicevolution:fusion_conductor",
+            "count": 1
+          }
+        }
+      ],
+      "rewards": [
+        {
+          "id": "238690E3CEAD1A1B",
+          "type": "currency",
+          "team_reward": false,
+          "amount": 3
+        },
+        {
+          "id": "5635BC40CBBC2474",
+          "type": "xp",
+          "team_reward": false,
+          "xp": 25
+        }
+      ]
+    },
+    {
+      "icon": {
         "id": "draconicevolution:basic_crafting_injector",
         "count": 1
       },
@@ -1564,6 +1602,46 @@
           "type": "xp",
           "team_reward": false,
           "xp": 35
+        }
+      ]
+    },
+    {
+      "icon": {
+        "id": "draconicevolution:chaotic_relay_crystal",
+        "count": 1
+      },
+      "x": 11.0,
+      "y": -3.0,
+      "dependencies": [
+        "5B95718D1E17A8AE",
+        "234C0BC014B93374"
+      ],
+      "size": 1.0,
+      "id": "65B5677588ED512D",
+      "tasks": [
+        {
+          "id": "094D4BD96434EE6D",
+          "type": "item",
+          "item": {
+            "id": "draconicevolution:chaotic_relay_crystal",
+            "count": 1
+          }
+        }
+      ],
+      "rewards": [
+        {
+          "id": "2CC47E3237FABF04",
+          "type": "item",
+          "item": {
+            "id": "draconicevolution:chaos_shard",
+            "count": 1
+          }
+        },
+        {
+          "id": "62A0214FBA1644F2",
+          "type": "xp",
+          "team_reward": false,
+          "xp": 100
         }
       ]
     },

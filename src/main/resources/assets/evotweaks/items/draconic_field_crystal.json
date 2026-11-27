@@ -1,0 +1,19 @@
+{
+  "model": {
+    "type": "minecraft:composite",
+    "models": [
+      {
+        "type": "minecraft:model",
+        "model": "evotweaks:block/draconic_field_crystal"
+      },
+      {
+        "type": "minecraft:special",
+        "base": "evotweaks:block/draconic_field_crystal",
+        "model": {
+          "type": "evotweaks:field_crystal",
+          "tier": 2
+        }
+      }
+    ]
+  }
+}

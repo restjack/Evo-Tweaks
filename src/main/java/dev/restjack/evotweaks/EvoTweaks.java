@@ -25,6 +25,7 @@ import org.slf4j.LoggerFactory;
  * - client.PortalSnapshots: nether portals show a still picture of the other side (client only).
  * - travel + client.travel: the Travel menu (homes, shared homes, players, /back, map waypoints, warps, waystones).
  * - resources/data/evotweaks/recipe: Mystical Agriculture Draconium ore infusion with the right output id.
+ * - fieldcrystal: Field Crystals (Draconic energy network crystal that powers every machine in a box). DE only.
  */
 @Mod(EvoTweaks.MODID)
 public final class EvoTweaks {
@@ -39,7 +40,13 @@ public final class EvoTweaks {
         // Travel menu. The server half needs FTB Essentials; without it the menu simply stays off.
         modBus.addListener(dev.restjack.evotweaks.travel.TravelNet::register);
         if (ModList.get().isLoaded("ftbessentials")) dev.restjack.evotweaks.travel.TravelServer.register(NeoForge.EVENT_BUS);
+        // Field Crystal: every class in fieldcrystal/ needs Draconic Evolution, so only touch it when DE is here.
+        boolean draconic = ModList.get().isLoaded("draconicevolution");
+        if (draconic) dev.restjack.evotweaks.fieldcrystal.FieldCrystals.register(modBus);
+        if (draconic) dev.restjack.evotweaks.catalyst.Catalyst.register(modBus); // Crystal Catalyst, same DE rule
         if (FMLEnvironment.getDist() == Dist.CLIENT) {
+            if (draconic) dev.restjack.evotweaks.fieldcrystal.client.FieldCrystalClient.register(modBus);
+            if (draconic) dev.restjack.evotweaks.catalyst.client.CatalystClient.register(modBus);
             SidebarPlacement.run(FMLPaths.GAMEDIR.get()); // before FTB Library reads its layout
             dev.restjack.evotweaks.client.PortalSnapshots.register(NeoForge.EVENT_BUS);
             dev.restjack.evotweaks.client.travel.TravelClient.register(modBus, NeoForge.EVENT_BUS);
