@@ -1,0 +1,60 @@
+plugins {
+    id 'java-library'
+    id 'net.neoforged.moddev' version '2.0.141'
+}
+
+group = mod_group_id
+version = "${minecraft_version}-${mod_version}"
+base.archivesName = 'EvoTweaks'
+java.toolchain.languageVersion = JavaLanguageVersion.of(25)
+
+neoForge {
+    version = project.neo_version
+    runs {
+        client { client() }
+        server { server(); programArgument '--nogui' }
+        configureEach { gameDirectory = file("run/${name}") }
+    }
+    mods { "${mod_id}" { sourceSet sourceSets.main } }
+}
+
+repositories { mavenCentral() }
+dependencies {
+    // Travel menu: other mods' jars, copied from the instance's mods folder into libs/ (not shipped inside ours).
+    compileOnly fileTree('libs') { include '*.jar' }
+    testImplementation platform('org.junit:junit-bom:5.12.2')
+    testImplementation 'org.junit.jupiter:junit-jupiter'
+    testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
+}
+tasks.named('test') { useJUnitPlatform() }
+
+def metadata = [
+        minecraft_version_range: minecraft_version_range, neo_version_range: neo_version_range,
+        loader_version_range: loader_version_range, mod_id: mod_id, mod_name: mod_name,
+        mod_version: mod_version, mod_authors: mod_authors, mod_description: mod_description
+]
+def generateModMetadata = tasks.register('generateModMetadata', ProcessResources) {
+    inputs.properties metadata
+    expand metadata
+    from 'src/main/templates'
+    into layout.buildDirectory.dir('generated/sources/modMetadata')
+}
+sourceSets.main.resources.srcDir generateModMetadata
+neoForge.ideSyncTask generateModMetadata
+
+// Installer.java reads this list: every file under evotweaks/install/ is copied into the game folder.
+def installRoot = file('src/main/resources/evotweaks/install')
+def generateInstallIndex = tasks.register('generateInstallIndex') {
+    def out = layout.buildDirectory.file('generated/installIndex/evotweaks/install.index')
+    inputs.dir installRoot
+    outputs.file out
+    doLast {
+        def lines = fileTree(installRoot).files.collect { installRoot.toPath().relativize(it.toPath()).toString().replace('\\', '/') }.sort()
+        out.get().asFile.parentFile.mkdirs()
+        out.get().asFile.text = lines.join('\n') + '\n'
+    }
+}
+sourceSets.main.resources.srcDir(files(layout.buildDirectory.dir('generated/installIndex')).builtBy(generateInstallIndex))
+tasks.named('processResources') { dependsOn generateInstallIndex }
+
+tasks.withType(JavaCompile).configureEach { options.encoding = 'UTF-8' }

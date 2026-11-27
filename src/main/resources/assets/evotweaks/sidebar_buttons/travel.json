@@ -1,0 +1,11 @@
+{
+  "icon": "minecraft:item/ender_pearl",
+  "sort_index": 900,
+  "click": [
+    "command:/evotweaks travel"
+  ],
+  "required_server_mods": [
+    "ftbessentials",
+    "evotweaks"
+  ]
+}

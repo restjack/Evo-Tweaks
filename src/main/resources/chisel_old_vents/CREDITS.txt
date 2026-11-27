@@ -1,0 +1,14 @@
+Chisel Old Vent Floor (resource pack)
+=====================================
+Makes the top face of Chisel's Technical Vents / Glowing Vents (Chisel for MC 26.1) look like the
+older "Old Vent" connected floor.
+
+Textures: the four 16x16 tiles are cut from technical_old_vent_ctm.png in Chisel Chipped
+Integration 1.3.9 (zSemper), whose textures come from the original Chisel mod by tterrag,
+Drullkus and minecreatr (Chisel-Team, https://github.com/Chisel-Team/Chisel). Chisel's code and
+these textures are licensed under the GNU GPL v2 (full text in LICENSE.txt, copied from Chisel
+Chipped Integration).
+
+Changes (2026-11-25): the 32x32 CTM sheet was split into four 16x16 tiles and renamed to the
+Chisel 26.1 file names technical_vents-top-ctm_{cornerless,horizontal,vertical,corner}.png.
+No pixels were altered. This pack is distributed under the GNU GPL v2.
